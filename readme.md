@@ -52,11 +52,11 @@ You will use **Tableau** to visually explore the data further. The questions hav
 
 ## Deliverables
 
-1. **A slides deck**: use [slides.com](https://slides.com/) for simple yet effective templates.
-2. **A presentation**: Your public presentation should last between 5 and 7 minutes.
-3. **SQL Queries**: Access the [SQL Questions file](./sql_questions_regression.md) and make sure you run these queries using SQL.
-4. **A Tableau Dashboard**: Follow the instructions in [this file](./tableau_regression.md) to build in Tableau.
-5. **Python code**: Your code will be reviewed. Make sure you follow the best practices explained in the class so far.
+1. **SQL Queries**: Access the [SQL Questions file](./sql_questions_regression.md) and make sure you run these queries using SQL.
+2. **A Tableau Dashboard**: Follow the instructions in [this file](./tableau_regression.md) to build in Tableau.
+3. **Python code**: Your code will be reviewed. Make sure you follow the best practices explained in the class so far.
+4. **A slides deck**: use [slides.com](https://slides.com/) for simple yet effective templates. 
+5. **A presentation**: Your public presentation should last between 5 and 7 minutes. (optional, if requested by the teacher)
 
 ## Timeline
 
